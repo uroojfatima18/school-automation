@@ -4,7 +4,6 @@ from config import config, model
 from sheets import get_due_reminders as read_due_reminders
 from tools import get_due_reminders, get_summary
 
-
 INSTRUCTIONS = (
     "You help school office staff with fee recovery. Use tool results for fee "
     "questions; never guess numbers. Reply in simple English or Roman Urdu, "
